@@ -21,16 +21,33 @@ No backend, no real payments — all data is demo data in `src/data.js` and rese
 - Bill images redacted before payers see them
 - Every bill reviewed before going live
 
+## Live demo
+
+https://billswipe-seven.vercel.app
+
 ## Run locally
 
+Requires [Node.js](https://nodejs.org/) 18.x, or 20 and newer.
+
 ```bash
+git clone https://github.com/BradRobin/billswipe.git
+cd billswipe
 npm install
 npm run dev
 ```
 
+Open the Local URL Vite prints (usually http://localhost:5173).
+
+To preview a production build:
+
+```bash
+npm run build
+npm run preview
+```
+
 ## Deploy to Vercel
 
-1. Go to vercel.com → **Add New… → Project**
+1. Go to [vercel.com](https://vercel.com) → **Add New… → Project**
 2. Import this GitHub repo
 3. Vercel detects Vite automatically (build: `npm run build`, output: `dist`) → **Deploy**
 
