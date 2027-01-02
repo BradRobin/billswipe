@@ -299,6 +299,10 @@ export default function App() {
               <button type="button" className="btn-primary pill" onClick={() => setUpView('mybills')}>View my bills</button>
             </div>
           )}
+
+          <footer className="credit">
+            <brad-credit><a href="https://bradrobinson.vercel.app" target="_blank" rel="noopener">Developed by Brad Robinson</a></brad-credit>
+          </footer>
         </main>
 
         <nav className="nav">
